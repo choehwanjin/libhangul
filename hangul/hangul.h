@@ -171,10 +171,7 @@ const char*  hanja_get_key(const Hanja* hanja);
 const char*  hanja_get_value(const Hanja* hanja);
 const char*  hanja_get_comment(const Hanja* hanja);
 
-#ifdef __cplusplus
-}
-#endif
-
+/* deprecated functions */
 void    hangul_keyboard_set_value(HangulKeyboard *keyboard,
 	int key, ucschar value) LIBHANGUL_DEPRECATED;
 void hangul_ic_set_combination(HangulInputContext *hic,
@@ -185,5 +182,9 @@ const char* hangul_ic_get_keyboard_id(unsigned index_) /* LIBHANGUL_DEPRECATED *
 const char* hangul_ic_get_keyboard_name(unsigned index_) /* LIBHANGUL_DEPRECATED */;
 
 #undef LIBHANGUL_DEPRECATED
+
+#ifdef __cplusplus
+}
+#endif
 
 #endif /* libhangul_hangul_h */
